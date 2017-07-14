@@ -1,9 +1,3 @@
-<h1 align="center">
-	<br>
-	<img width="200" src="https://github.com/AdiChat/Find.Your.Purpose/blob/master/store/logo.jpg" alt="be happy">
-	<br>
-</h1>
-
 ## Best services providing student discounts one must try
 
 This is a humble list to document the best services providing student discounts so that every student can take the benefit of all these services.
@@ -13,6 +7,9 @@ This is a humble list to document the best services providing student discounts 
 * [Electronic devices]()
 * [Entertainment](#entertainment)
 * [Lens and spectacles]()
+* [Web hosting]()
+* [Domain name]()
+* [Collective discounts]()
 
 # Electronic devices
 
@@ -40,9 +37,21 @@ This is a humble list to document the best services providing student discounts 
 
 * [Lenstore.co.uk](https://www.lenstore.co.uk/unidays-student-discount): 15% Off on the first order
 
+# Web Hosting
 
----
+  * [Digital Ocean](https://www.digitalocean.com) - Provides $50 in hosting credit for every student that signs up for the [Github Student Developer Pack](https://education.github.com/pack).
 
-<p align="center">
-	<a href="https://github.com/AdiChat/Find.Your.Purpose/blob/master/store/CODE_OF_CONDUCT.md">Code of conduct</a> | <a href="https://github.com/AdiChat/Find.Your.Purpose/blob/master/store/CONTRIBUTE.md">Contribute</a>
-</p>
+  * [Gwiddle](https://gwiddle.co.uk) - Provides hosting for 2 websites, 5 mail accounts, 4 MySQL DBs, 4 cron jobs, 1.5GB bandwidth, and 2GB diskspace free to verified students. 
+
+  * [RoseHosting](https://www.rosehosting.com)  - Offers a recurring 20% discount on all their [managed Linux VPS](https://www.rosehosting.com/linux-vps-hosting.html) and [Shared hosting plans](https://www.rosehosting.com/linux-shared-hosting.html) when paying monthly. Students can use the discount by applying the coupon code `STUDENT20`. 
+
+# Domain Name 
+
+  * [NameCheap](http://nc.me) - One year domain name registration on the .me TLD ($18.99/year) via [Github Student Developer Pack](https://education.github.com/pack)
+
+# Collective discounts
+
+* [Student Developer Pack](https://education.github.com/pack): Discounts on several software products
+
+* [Student Advantage card](http://www.studentadvantage.com/discountcard/): Save money on over 100 national brands on variety of products
+

@@ -5,6 +5,8 @@ This is a humble list to document the best services providing student discounts 
 # Index
 
 * [Electronic devices]()
+* [Shopping]()
+* [Apparel]()
 * [Vehicles]()
 * [Entertainment](#entertainment)
 * [Lens and spectacles]()
@@ -36,19 +38,11 @@ This is a humble list to document the best services providing student discounts 
 
 * [ASOS](): Stay stylish with 10% off ASOS duds.
 
-* [Banana Republic](): 15% off full-priced items in store.
+* [Banana Republic](), [J.Crew](), [The Limited](), [Medelita](), [Madewell](): 15% off 
 
 * [Club Monaco](): 20% off regular and sale priced items in any Club Monaco store and online.
 
 * [Goodwill](): 10% discount with student ID.
-
-* [J.Crew](): 15% off
-
-* [The Limited](): 15% off 
-
-* [Medelita](): 15% off 
-
-* [Madewell](): 15% off 
 
 * [TOMS](): 10% cash back on shoes 
 

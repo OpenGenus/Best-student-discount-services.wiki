@@ -5,6 +5,7 @@ This is a humble list to document the best services providing student discounts 
 # Index
 
 * [Electronic devices]()
+* [Vehicles]()
 * [Entertainment](#entertainment)
 * [Lens and spectacles]()
 * [Web hosting]()
@@ -24,6 +25,46 @@ This is a humble list to document the best services providing student discounts 
 * [Lenovo](): Lenovo has an Academic Purchase Program that offers student discounts on laptops, tablets, and desktop computers. Discounts vary depending on your school. 
 
 * [Sony](http://store.sony.com/gsi/webstore/WFS/SNYNA-SNYUS-Site/en_US/-/USD/ViewPurchasePrograms-EDULandingPage): Through Sony Student Store membership, save up to 10% on merchandise.
+
+# Shopping
+
+* [Amazon Prime Student](https://www.amazon.com/Amazon-Student/b): receive a six-month trial that includes Free Two-Day Shipping on over 50 million items, unlimited streaming of Prime movies and TV shows, 90% off on text books and more. 
+
+# Apparel
+
+* [Alex and Ani](): Students get 10% off in stores with a when you flash a valid school ID. 
+
+* [ASOS](): Stay stylish with 10% off ASOS duds.
+
+* [Banana Republic](): 15% off full-priced items in store.
+
+* [Club Monaco](): 20% off regular and sale priced items in any Club Monaco store and online.
+
+* [Goodwill](): 10% discount with student ID.
+
+* [J.Crew](): 15% off
+
+* [The Limited](): 15% off 
+
+* [Medelita](): 15% off 
+
+* [Madewell](): 15% off 
+
+* [TOMS](): 10% cash back on shoes 
+
+* [Topshop](): 10% off Topshop apparel in stores and online.
+
+# Vehicles
+
+* [Chevrolet](http://www.chevrolet.com/discounts): Discounts available on selected models for professors and students
+
+* [GM](https://www.gmcollegediscount.com/vehicles/): Discounts available on selected models of 3 brands
+
+# Courses
+
+* [Faltiron School](): Free one-month membership ($149 value) to Community-Powered Bootcamp
+
+* [Thinkful](): One month of access to a web development course 
 
 # Entertainment
 

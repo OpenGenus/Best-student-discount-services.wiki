@@ -4,6 +4,7 @@ This is a humble list to document the best services providing student discounts 
 
 # Index
 
+* [Collective discounts]()
 * [Electronic devices]()
 * [Shopping]()
 * [Food]()
@@ -13,7 +14,12 @@ This is a humble list to document the best services providing student discounts 
 * [Lens and spectacles]()
 * [Web hosting]()
 * [Domain name]()
-* [Collective discounts]()
+
+# Collective discounts
+
+* [Student Developer Pack](https://education.github.com/pack): Discounts on several software products
+
+* [Student Advantage card](http://www.studentadvantage.com/discountcard/): Save money on over 100 national brands on variety of products
 
 # Electronic devices
 
@@ -28,6 +34,20 @@ This is a humble list to document the best services providing student discounts 
 * [Lenovo](): Lenovo has an Academic Purchase Program that offers student discounts on laptops, tablets, and desktop computers. Discounts vary depending on your school. 
 
 * [Sony](http://store.sony.com/gsi/webstore/WFS/SNYNA-SNYUS-Site/en_US/-/USD/ViewPurchasePrograms-EDULandingPage): Through Sony Student Store membership, save up to 10% on merchandise.
+
+# Software
+
+### Version control 
+
+* [Tower](http://www.git-tower.com/buy) -  Version control with git. Students get a 50% discount.
+
+* [GitKraken PRO](https://www.gitkraken.com/github-student-developer-pack) - Free for 1 year via [Github Student Developer Pack](https://education.github.com/pack).
+
+### Design and Photo Editing
+
+  * [Sketch](https://backend.bohemiancoding.com/store/edu/) - 50% off on an educational license.
+
+
 
 # Shopping
 
@@ -103,9 +123,5 @@ This is a humble list to document the best services providing student discounts 
 
   * [NameCheap](http://nc.me) - One year domain name registration on the .me TLD ($18.99/year) via [Github Student Developer Pack](https://education.github.com/pack)
 
-# Collective discounts
 
-* [Student Developer Pack](https://education.github.com/pack): Discounts on several software products
-
-* [Student Advantage card](http://www.studentadvantage.com/discountcard/): Save money on over 100 national brands on variety of products
 

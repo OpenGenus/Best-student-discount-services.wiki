@@ -47,13 +47,15 @@ This is a humble list to document the best services providing student discounts 
 
 * [GitKraken PRO](https://www.gitkraken.com/github-student-developer-pack) - Free for 1 year via [Github Student Developer Pack](https://education.github.com/pack).
 
-### Design and Photo Editing
+### Design and modeling tools
 
   * [Sketch](https://backend.bohemiancoding.com/store/edu/) - 50% off on an educational license.
 
-  * [Adobe Creative Cloud](http://www.adobe.com/creativecloud/buy/students.html) - 60% off for students
+  * [Axure RP](http://www.axure.com/edu): Free educational license of Axure RP Pro
 
-  * [Amazon Web Services](http://www.awseducate.com/application) - free by joining AWS Educate today.
+  * [Vertabelo](https://my.vertabelo.com/sign-up/create-academic): Free academic accounts for students 
+
+  * [Framer](http://framerjs.com/pricing/): 50% off on an educational license.
 
 ### Game Development Tools
 
@@ -65,6 +67,23 @@ This is a humble list to document the best services providing student discounts 
 
  * [Autodesk Entertainment Creation Suite Ultimate](http://www.autodesk.com/education/free-software/entertainment-creation-suite-ultimate) - 3-Year free License for students.
 
+### Visual Analytics
+
+  * [CartoDB](https://cartodb.com/solutions/education-and-research/): Additional space & features for free accounts or 20% discount on paid accounts.
+
+  * [Tableau Desktop](https://www.tableau.com/academic/students): One Year free Professional License for Students.
+
+  * [SAS University Edition](http://www.sas.com/en_us/software/university-edition.html): Free for students
+
+# Developer Services
+
+* [HackHands](https://hackhands.com/education/): $25 in platform credit to students via [Github Student Developer Pack](https://education.github.com/pack).
+
+* [Amazon Web Services](http://www.awseducate.com/application) - free by joining AWS Educate today.
+
+* [Send Grid](https://sendgrid.com/partner/github-education) - 15K free emails/month (normally limited to 200 free emails/day) via [Github Student Developer Pack](https://education.github.com/pack).
+
+* [Adobe Creative Cloud](http://www.adobe.com/creativecloud/buy/students.html) - 60% off for students
 
 # Shopping
 

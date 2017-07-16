@@ -6,7 +6,12 @@ This is a humble list to document the best services providing student discounts 
 
 * [Collective discounts]()
 * [Electronic devices]()
-* [Shopping]()
+* [Software]()
+* [Developer Services]()
+* [Music]()
+* [Shipping]()
+* [Insurance]()
+* [Newspaper Subscription]()
 * [Food]()
 * [Apparel]()
 * [Vehicles]()
@@ -93,9 +98,28 @@ This is a humble list to document the best services providing student discounts 
 
 * [Adobe Creative Cloud](http://www.adobe.com/creativecloud/buy/students.html) - 60% off for students
 
-# Shopping
+# Music
 
-* [Amazon Prime Student](https://www.amazon.com/Amazon-Student/b): receive a six-month trial that includes Free Two-Day Shipping on over 50 million items, unlimited streaming of Prime movies and TV shows, 90% off on text books and more. 
+* [Spotify](https://www.spotify.com/us/student/): $4.99 for students
+
+* [Apple Music](https://support.apple.com/en-us/HT205928): Discount for 4 years
+
+
+# Shipping
+
+* [FedEx](http://www.fedex.com/kr_english/about/local/currentattractions/sdc.html): 30% on a document with FedEx Envelop/Pak and 20% on a package with FedEx IP service
+
+# Insurance
+
+* [StateFarm](https://www.statefarm.com/insurance/auto/discounts/): 25% off on keeping good grades.
+
+# Newspaper Subscription
+
+* [Wall Street Journal](https://buy.wsj.com/shopandbuy/order/subscribe.jsp?trackCode=aaqntppp): $49 a year 
+
+* [NewYork Times](https://www.nytimes.com/subscriptions/edu/lp8LQFK.html): $1 a week
+
+* [Economist](https://subscription.economist.com/DE/EngCore/Ecom/Default): Discount varies on plan
 
 # Food
 

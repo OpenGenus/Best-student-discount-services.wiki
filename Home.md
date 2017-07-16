@@ -59,13 +59,21 @@ This is a humble list to document the best services providing student discounts 
 
 ### Game Development Tools
 
- * [Unity3D](https://unity3d.com/education) - Students are offered a yearly license of $100 USD.
+ * [Unity3D](https://unity3d.com/education): Students are offered a yearly license of $100 USD.
 
- * [Unreal Game Engine](https://www.unrealengine.com/education) - Free through [Github Student Developer Pack](https://education.github.com/pack)
+ * [Unreal Game Engine](https://www.unrealengine.com/education): Free through [Github Student Developer Pack](https://education.github.com/pack)
+
+## IDE and Code Editing
+
+  * [Intel® Parallel Studio XE 2015](https://software.intel.com/en-us/qualify-for-free-software/student): Free for students.
+
+  * [Xamarin IDE](http://xamarin.com/student): Free for students.
+
+  * [Bootstrap Studio](https://bootstrapstudio.io/pages/student-license): Free for students.
 
 ### 3D Animation and Modeling Software
 
- * [Autodesk Entertainment Creation Suite Ultimate](http://www.autodesk.com/education/free-software/entertainment-creation-suite-ultimate) - 3-Year free License for students.
+ * [Autodesk Entertainment Creation Suite Ultimate](http://www.autodesk.com/education/free-software/entertainment-creation-suite-ultimate): 3-Year free License for students.
 
 ### Visual Analytics
 

@@ -21,6 +21,8 @@ This is a humble list to document the best services providing student discounts 
 
 * [Student Advantage card](http://www.studentadvantage.com/discountcard/): Save money on over 100 national brands on variety of products
 
+* [AWS Educate](https://www.awseducate.com/microsite/CommunitiesEngageHome): credits to access AWS services for free. Free labs on services such as EC2, S3, and others
+
 # Electronic devices
 
 * [Apple](http://store.apple.com/us/browse/campaigns/education_pricing): Students and educators save 5% off most purchases; save up to $200 on a new Mac or a new iPad with Apple’s Education pricing. 
@@ -47,6 +49,19 @@ This is a humble list to document the best services providing student discounts 
 
   * [Sketch](https://backend.bohemiancoding.com/store/edu/) - 50% off on an educational license.
 
+  * [Adobe Creative Cloud](http://www.adobe.com/creativecloud/buy/students.html) - 60% off for students
+
+  * [Amazon Web Services](http://www.awseducate.com/application) - free by joining AWS Educate today.
+
+### Game Development Tools
+
+ * [Unity3D](https://unity3d.com/education) - Students are offered a yearly license of $100 USD.
+
+ * [Unreal Game Engine](https://www.unrealengine.com/education) - Free through [Github Student Developer Pack](https://education.github.com/pack)
+
+### 3D Animation and Modeling Software
+
+ * [Autodesk Entertainment Creation Suite Ultimate](http://www.autodesk.com/education/free-software/entertainment-creation-suite-ultimate) - 3-Year free License for students.
 
 
 # Shopping

@@ -6,12 +6,14 @@ This is a humble list to document the best services providing student discounts 
 
 * [Collective discounts]()
 * [Electronic devices]()
+* [Productivity apps]()
 * [Software]()
 * [Developer Services]()
 * [Music]()
 * [Shipping]()
 * [Insurance]()
 * [Newspaper Subscription]()
+* [Hotel]()
 * [Food]()
 * [Apparel]()
 * [Vehicles]()
@@ -21,6 +23,8 @@ This is a humble list to document the best services providing student discounts 
 * [Domain name]()
 
 # Collective discounts
+
+* [International Student Identity Card](https://www.isic.org/): Any full-time student over 12 years old qualifies for 42,000 discounts in 130 countries
 
 * [Student Developer Pack](https://education.github.com/pack): Discounts on several software products
 
@@ -43,6 +47,10 @@ This is a humble list to document the best services providing student discounts 
 * [Lenovo](): Lenovo has an Academic Purchase Program that offers student discounts on laptops, tablets, and desktop computers. Discounts vary depending on your school. 
 
 * [Sony](http://store.sony.com/gsi/webstore/WFS/SNYNA-SNYUS-Site/en_US/-/USD/ViewPurchasePrograms-EDULandingPage): Through Sony Student Store membership, save up to 10% on merchandise.
+
+# Productivity apps
+
+* [Evernote](https://evernote.com/students/): One year of the premium plan for 75% off
 
 # Software
 
@@ -104,6 +112,7 @@ This is a humble list to document the best services providing student discounts 
 
 * [Apple Music](https://support.apple.com/en-us/HT205928): Discount for 4 years
 
+* [Cascio Interstate Music](http://www.interstatemusic.com/): 10% off orders over $69
 
 # Shipping
 
@@ -113,6 +122,8 @@ This is a humble list to document the best services providing student discounts 
 
 * [StateFarm](https://www.statefarm.com/insurance/auto/discounts/): 25% off on keeping good grades.
 
+* [Geico](https://www.geico.com/save/discounts/student-discounts/): Students under 25 with good grades can get up to a 15% discount
+
 # Newspaper Subscription
 
 * [Wall Street Journal](https://buy.wsj.com/shopandbuy/order/subscribe.jsp?trackCode=aaqntppp): $49 a year 
@@ -120,6 +131,20 @@ This is a humble list to document the best services providing student discounts 
 * [NewYork Times](https://www.nytimes.com/subscriptions/edu/lp8LQFK.html): $1 a week
 
 * [Economist](https://subscription.economist.com/DE/EngCore/Ecom/Default): Discount varies on plan
+
+# Hotel
+
+* [Planet Hollywood](https://www.caesars.com/planet-hollywood): 15% off on rooms
+
+* [Harrah's Laughlin](https://www.totalrewards.com/reserve/): 15% off on bookings
+
+# Travel
+
+* [Eurail](http://www.eurail.com/eurail-passes/deals-discounts/youth-discounts): 35% off the regular Adult Fare for students under 25
+
+* [Amtrak](http://www.amtrak.com/student-discount): 10% off on train and bus service
+
+* [Budget Truck Rental](https://www.budgettruck.com/): Up to 20% off truck rental
 
 # Food
 
